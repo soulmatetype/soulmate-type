@@ -160,6 +160,10 @@
   .btn-gold{background:linear-gradient(135deg,var(--gold),#b8860b);color:#1a1206;padding:18px 30px;font-size:clamp(17px,2.2vw,20px);box-shadow:0 12px 34px rgba(227,179,65,.28);min-height:62px}
   .btn-gold:active{transform:translateY(1px)}
   .door-note{color:var(--faint);font-size:14px;line-height:1.55;margin:14px 0 0;text-align:center}
+  .men .door-body{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:34px;align-items:center}
+  .door-body-main{display:flex;flex-direction:column;min-width:0}
+  .door-flyer{margin:0}
+  .door-flyer img{display:block;width:250px;max-width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
 
   /* ── Sections ─────────────────────────── */
   .section-head{margin:64px 0 8px}
@@ -295,6 +299,9 @@
     .wrap{padding:20px 18px 110px}
     .hero{grid-template-columns:1fr;gap:26px;margin-top:24px}
     .hero-img{max-width:440px;margin:0 auto}
+    .men .door-body{grid-template-columns:1fr;gap:26px}
+    .door-flyer{justify-self:center}
+    .door-flyer img{width:min(290px,100%)}
     .pillars,.steps,.reasons{grid-template-columns:1fr}
     .belief,.smartbox{padding:30px 24px}
     .smartbox{grid-template-columns:1fr}
@@ -383,6 +390,7 @@
         <p class="verse-ref">Proverbs 18:22</p>
       </div>
       <div class="door-body">
+        <div class="door-body-main">
         <p class="door-eyebrow">For the Men</p>
         <h3>HE WHO FINDS A WIFE</h3>
         <p class="door-sub">This is your section, fellas. The finding starts with you.</p>
@@ -391,6 +399,10 @@
           <a class="btn btn-gold" href="https://forms.gle/ojkUyCU13PcGdN8H6" target="_blank" rel="noopener">Apply to Be on the Show →</a>
           <p class="door-note">Men's registration · Includes the Soulmate Type test</p>
         </div>
+        </div>
+        <figure class="door-flyer">
+          <a href="https://www.instagram.com/themarriagepastor" target="_blank" rel="noopener"><img src="images/he-who-finds-a-wife-flyer-vertical.jpg" alt="He Who Finds a Wife — the live show hosted by Michael D. Ballard, The Marriage Pastor: unscripted live interviews, ladies tune in, live Wednesday nights 9:30 PM EST on Instagram @themarriagepastor"></a>
+        </figure>
       </div>
     </section>
 
