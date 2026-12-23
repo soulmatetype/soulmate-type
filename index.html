@@ -133,8 +133,12 @@
   .door-card.men{border:1.5px solid var(--gold);box-shadow:0 16px 40px rgba(227,179,65,.10)}
   .door-card.women{border:1.5px solid var(--magenta);box-shadow:0 16px 40px rgba(216,30,122,.14)}
   .door-card.women{display:grid;grid-template-columns:1.15fr .85fr}
-  .door-card.women .women-media{height:auto;display:block;padding:26px 0 26px 26px}
-  .door-card.women .women-media img{position:absolute;top:26px;right:0;bottom:26px;left:26px;width:auto;height:auto;object-fit:cover;object-position:center 22%;border-radius:16px;display:block}
+  .door-card.women .women-left{display:flex;flex-direction:column;justify-content:space-between;padding:26px 0 28px 26px}
+  .door-card.women .women-media{height:auto;position:static;overflow:visible;padding:0}
+  .door-card.women .women-media img{position:static;width:100%;height:auto;border-radius:16px;display:block}
+  .door-card.women .women-left .btn-wrap{margin-top:26px}
+  .door-card.women .women-left .btn{width:100%}
+  .door-card.women .door-body{justify-content:center}
   .men .door-copy{max-width:720px}
   .men .btn-wrap{max-width:560px}
   .door-media{height:270px;flex:0 0 auto;position:relative;overflow:hidden}
@@ -288,8 +292,12 @@
     .door-media{height:250px}
     .door-card.women{grid-template-columns:1fr}
     .women-media{height:auto;padding:18px 18px 0}
-    .door-card.women .women-media{height:250px;padding:18px 18px 0}
-    .door-card.women .women-media img{top:18px;right:18px;bottom:0;left:18px}
+    .door-card.women{display:flex;flex-direction:column}
+    .door-card.women .women-left{display:contents}
+    .door-card.women .women-media{order:1;height:auto;padding:18px 18px 0}
+    .door-card.women .women-media img{width:100%;height:auto}
+    .door-card.women .door-body{order:2;padding-bottom:0}
+    .door-card.women .women-left .btn-wrap{order:3;margin:26px 30px 28px}
     .types{grid-template-columns:repeat(2,1fr)}
     .type-detail .dgrid{grid-template-columns:1fr}
     .appbox{grid-template-columns:1fr;padding:30px 24px}
@@ -413,8 +421,14 @@
 
     <!-- FOR THE WOMEN -->
     <section class="door-card women" id="for-women" aria-label="For the women — The Wife Ready to Be Found">
-      <div class="door-media women-media">
-        <img src="images/wives-ready-to-be-found.jpg" alt="Six women smiling together on a couch at sunset, each holding up her left hand and pointing to her bare ring finger — wives ready to be found">
+      <div class="women-left">
+        <div class="door-media women-media">
+          <img src="images/wives-ready-to-be-found.jpg" alt="Six women smiling together on a couch at sunset, each holding up her left hand and pointing to her bare ring finger — wives ready to be found">
+        </div>
+        <div class="btn-wrap">
+          <a class="btn btn-primary" href="https://docs.google.com/forms/d/1yIqxYe2RpmlgqGWzgoovkioff_tIqRasex83cN4xZ1A/viewform" target="_blank" rel="noopener">Reach Out — Take the Test →</a>
+          <p class="door-note">Ladies' form · Name the man you're interested in · Same 56 questions</p>
+        </div>
       </div>
       <div class="door-body">
         <p class="door-eyebrow">For the Women</p>
@@ -422,10 +436,6 @@
         <p class="door-copy">You saw him on the show. You heard how he thinks, what he’s building, and what he’s looking for — and you believe you’d be the perfect wife for this man.</p>
         <p class="door-sub">Don’t just wonder if you match. Find out.</p>
         <p class="door-copy">Click below, tell us his name, and take the 56-question Soulmate Type test — the same one he took. You’ll discover your Co-Builder type and whether you’re the match for his. If your types fit, we’ll send him your information.</p>
-        <div class="btn-wrap">
-          <a class="btn btn-primary" href="https://docs.google.com/forms/d/1yIqxYe2RpmlgqGWzgoovkioff_tIqRasex83cN4xZ1A/viewform" target="_blank" rel="noopener">Reach Out — Take the Test →</a>
-          <p class="door-note">Ladies' form · Name the man you're interested in · Same 56 questions</p>
-        </div>
       </div>
     </section>
   </div>
